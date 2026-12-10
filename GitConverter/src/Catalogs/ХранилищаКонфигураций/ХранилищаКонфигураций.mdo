@@ -120,7 +120,9 @@
     </synonym>
     <type>
       <types>String</types>
-      <stringQualifiers/>
+      <stringQualifiers>
+        <length>1000</length>
+      </stringQualifiers>
     </type>
     <toolTip>
       <key>ru</key>
@@ -462,7 +464,9 @@
     </synonym>
     <type>
       <types>String</types>
-      <stringQualifiers/>
+      <stringQualifiers>
+        <length>256</length>
+      </stringQualifiers>
     </type>
     <toolTip>
       <key>ru</key>
@@ -545,7 +549,9 @@
     </synonym>
     <type>
       <types>String</types>
-      <stringQualifiers/>
+      <stringQualifiers>
+        <length>256</length>
+      </stringQualifiers>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
@@ -569,12 +575,14 @@
     </type>
     <toolTip>
       <key>ru</key>
-      <value>Количество версий которое может быть подготовлено заранее перед коммитом. Если не указано, то без ограничений.</value>
+      <value>Количество версий которое может быть подготовлено заранее перед коммитом.</value>
     </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillFromFillingValue>true</fillFromFillingValue>
     <fillValue xsi:type="core:NumberValue">
-      <value>0</value>
+      <value>10</value>
     </fillValue>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
@@ -648,7 +656,7 @@
     </type>
     <toolTip>
       <key>ru</key>
-      <value>При выгрузке в XML не выгружаются ссылки к недостижимым объектам, т. е. к таким объектам, которые были удалены в одной из предыдущих версий конфигурации (-ignoreUnresolvedReferences).</value>
+      <value>При выгрузке в XML не выгружаются ссылки к недостижимым объектам, т.е. к таким объектам, которые были удалены в одной из предыдущих версий конфигурации (-ignoreUnresolvedReferences).</value>
     </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
@@ -853,7 +861,10 @@
     </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:BooleanValue">
+      <value>true</value>
+    </fillValue>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
@@ -873,7 +884,10 @@
     </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:BooleanValue">
+      <value>true</value>
+    </fillValue>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3590dd4a-581c-44c7-8ad4-04f93e6ef3b3">
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8a5197c6-c1cc-4d56-8ae6-ee891ab6db2d">
   <producedTypes>
-    <selectionType typeId="9a495bcb-b6b9-4e61-9030-b6c42e1f5ecf" valueTypeId="712c6758-c984-4d63-aee5-7396e90549d1"/>
-    <listType typeId="a6ffebaf-9b53-406e-84ca-e95c4fe33c2f" valueTypeId="335fe3d2-13c5-44d1-8784-68f7487230ba"/>
-    <managerType typeId="21918343-a398-4a67-952d-9113fe81e463" valueTypeId="70b76117-459c-46e5-8b5d-2f8c6f3c918a"/>
-    <recordSetType typeId="fb452c3d-4374-4cc3-b273-b99b85574a01" valueTypeId="1d58cce7-f1cb-42a6-962f-4381f2c16cd3"/>
-    <recordKeyType typeId="2399ca23-04de-4e43-901c-686ae64cc6d0" valueTypeId="babc45c2-e2da-472c-a36a-b26c4076bc38"/>
-    <recordType typeId="6ba806ea-93cd-4afd-b1a2-9ed3c02289fb" valueTypeId="2cd0a3ed-3423-4662-ba46-cb36de086eba"/>
-    <recordManagerType typeId="1628505f-bacf-4e19-8abd-cd0481a6c6aa" valueTypeId="0d0b0963-60b4-4a8f-a4ee-9285aec1bcf9"/>
+    <selectionType typeId="728248e6-c929-4cc1-95a9-87ce48238cd4" valueTypeId="1be40a21-fee7-407f-ac41-c84c844d9f6a"/>
+    <listType typeId="babb4ce8-fcf8-4d09-aaed-e0f17bf36f0a" valueTypeId="017aa815-15d2-44e7-9dea-3c6c0c1e36f4"/>
+    <managerType typeId="c5bbe476-08b1-4811-8a0f-164afe099d71" valueTypeId="228f2282-4b65-47ed-9204-ec977cb28527"/>
+    <recordSetType typeId="b9369fc6-a83a-4096-9af5-3ab59bc4e043" valueTypeId="b762aefa-584b-4d8a-8443-88333a81a8dc"/>
+    <recordKeyType typeId="cf5f0bfa-d6ad-4ce9-8b78-325efed0f95d" valueTypeId="55841f44-3f9b-4d5f-a430-c1a1adff9da7"/>
+    <recordType typeId="7d88c007-bf0f-4cbd-9e3c-1c6c9e8f7577" valueTypeId="688618df-d8f0-4c4f-9a1a-8a039a2b43d5"/>
+    <recordManagerType typeId="39d06345-3108-49ee-8220-864f4c6a4ce7" valueTypeId="f6b11914-3792-4fec-97d6-024f0a13bf4f"/>
   </producedTypes>
   <name>СостоянияВерсий</name>
   <synonym>
@@ -15,6 +15,7 @@
     <value>Состояния версий</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
+  <defaultListForm>InformationRegister.СостоянияВерсий.Form.ФормаСписка</defaultListForm>
   <standardAttributes>
     <dataHistory>Use</dataHistory>
     <name>Active</name>
@@ -54,14 +55,14 @@
   </standardAttributes>
   <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
   <dataLockControlMode>Managed</dataLockControlMode>
-  <resources uuid="a32294b7-3e05-49af-b509-021889a00233">
-    <name>Состояние</name>
+  <resources uuid="d3860b8c-7d5a-4c76-9375-14af6882584a">
+    <name>ВозниклаОшибка</name>
     <synonym>
       <key>ru</key>
-      <value>Состояние</value>
+      <value>Возникла ошибка</value>
     </synonym>
     <type>
-      <types>EnumRef.СостоянияВерсии</types>
+      <types>Boolean</types>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
@@ -69,25 +70,7 @@
     <dataHistory>Use</dataHistory>
     <fillValue xsi:type="core:UndefinedValue"/>
   </resources>
-  <resources uuid="ad2e4a33-bff9-4cda-9a67-8d656bf80ddc">
-    <name>НомерСеанса</name>
-    <synonym>
-      <key>ru</key>
-      <value>Номер сеанса</value>
-    </synonym>
-    <type>
-      <types>Number</types>
-      <numberQualifiers>
-        <precision>11</precision>
-      </numberQualifiers>
-    </type>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-    <fillValue xsi:type="core:UndefinedValue"/>
-  </resources>
-  <resources uuid="df5f9526-b2cb-4945-9cc2-dc3312941f24">
+  <resources uuid="4c252c98-b3bc-4146-b653-0ad83e48cd1a">
     <name>НачалоСеанса</name>
     <synonym>
       <key>ru</key>
@@ -103,7 +86,7 @@
     <dataHistory>Use</dataHistory>
     <fillValue xsi:type="core:UndefinedValue"/>
   </resources>
-  <dimensions uuid="b5534635-7326-4ef3-9053-875612bfe4e5">
+  <dimensions uuid="5103e5fb-9b20-46f3-b4cc-4e52a9eaef63">
     <name>ВерсияХранилища</name>
     <synonym>
       <key>ru</key>
@@ -121,4 +104,67 @@
     <master>true</master>
     <mainFilter>true</mainFilter>
   </dimensions>
+  <dimensions uuid="5b4b3513-f410-4111-af85-e0148ec65305">
+    <name>Состояние</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состояние</value>
+    </synonym>
+    <type>
+      <types>EnumRef.СостоянияВерсии</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="a1de74f6-4f84-4fe2-8d7b-3d8d2a839fa9">
+    <name>НомерСеанса</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер сеанса</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>11</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="b8c8ff37-0bf9-4b41-a0e4-e02920e27b57">
+    <name>Хранилище</name>
+    <synonym>
+      <key>ru</key>
+      <value>Хранилище</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ХранилищаКонфигураций</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="7edf111d-3d83-49ea-a0e0-c8e2ea05ff1e">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
 </mdclass:InformationRegister>

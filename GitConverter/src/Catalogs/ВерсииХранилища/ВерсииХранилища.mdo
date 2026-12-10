@@ -357,18 +357,35 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="cc95cf24-66a0-4b28-8de9-068ad9e2f1c1">
-    <name>ТекстОшибки</name>
+    <name>КраткийТекстОшибки</name>
     <synonym>
       <key>ru</key>
-      <value>Текст ошибки</value>
+      <value>Кратко</value>
     </synonym>
     <type>
       <types>String</types>
-      <stringQualifiers/>
+      <stringQualifiers>
+        <length>256</length>
+      </stringQualifiers>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="bfd45c77-896f-4f4d-9e14-ce693d0e06c3">
+    <name>ПодробныеТекстыОшибок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Подробные тексты ошибок</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
@@ -571,5 +588,20 @@
     <modifiesData>true</modifiesData>
     <representation>Auto</representation>
     <onMainServerUnavalableBehavior>MakeDisable</onMainServerUnavalableBehavior>
+  </commands>
+  <commands uuid="76e15057-2410-4c2a-844a-a93afd3120e6">
+    <name>Журнал</name>
+    <synonym>
+      <key>ru</key>
+      <value>Журнал</value>
+    </synonym>
+    <group>FormCommandBarImportant</group>
+    <commandParameterType>
+      <types>CatalogRef.ВерсииХранилища</types>
+    </commandParameterType>
+    <representation>Auto</representation>
+    <picture xsi:type="core:PictureRef">
+      <picture>StdPicture.EventLog</picture>
+    </picture>
   </commands>
 </mdclass:Catalog>

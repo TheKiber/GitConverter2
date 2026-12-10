@@ -15,6 +15,7 @@
     <value>Имена пользователей</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
+  <defaultListForm>InformationRegister.ИнформацияПользователей.Form.ФормаСписка</defaultListForm>
   <standardAttributes>
     <dataHistory>Use</dataHistory>
     <name>Active</name>
@@ -144,6 +145,15 @@
     <fillValue xsi:type="core:UndefinedValue"/>
     <mainFilter>true</mainFilter>
   </dimensions>
+  <forms uuid="c8f66407-68ee-404f-9da3-b3d278ba4179">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
   <commands uuid="cf44c985-9889-46c7-b596-fe47d4d8a799">
     <name>ИменаПользователей</name>
     <synonym>
@@ -154,6 +164,30 @@
     <representation>PictureAndText</representation>
     <picture xsi:type="core:PictureRef">
       <picture>StdPicture.User</picture>
+    </picture>
+  </commands>
+  <commands uuid="45f7ac77-53b3-4338-bc8c-722a92553210">
+    <name>ВыгрузитьИнформациюОПользователяхВ_XML</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выгрузить информацию о пользователях в XML</value>
+    </synonym>
+    <group>ActionsPanelTools</group>
+    <representation>PictureAndText</representation>
+    <picture xsi:type="core:PictureRef">
+      <picture>StdPicture.SaveFile</picture>
+    </picture>
+  </commands>
+  <commands uuid="02dd92eb-c6b0-4d48-9df1-4567e8cb03e6">
+    <name>ЗагрузитьИнформациюОПользователяхИзXML</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузить информацию о пользователях из XML</value>
+    </synonym>
+    <group>ActionsPanelTools</group>
+    <representation>PictureAndText</representation>
+    <picture xsi:type="core:PictureRef">
+      <picture>CommonPicture.ЗаполнитьФорму</picture>
     </picture>
   </commands>
 </mdclass:InformationRegister>

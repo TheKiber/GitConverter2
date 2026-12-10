@@ -6,7 +6,7 @@
       <visible/>
     </visibilityFragments>
     <visibilityFragments>
-      <command>InformationRegister.СостоянияВерсий.StandardCommand.OpenList</command>
+      <command>0:3590dd4a-581c-44c7-8ad4-04f93e6ef3b3</command>
       <visible/>
     </visibilityFragments>
     <visibilityFragments>
@@ -15,6 +15,14 @@
     </visibilityFragments>
     <visibilityFragments>
       <command>Catalog.ОчередиВыполнения.Command.НастойкаОбщихОчередей</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
+      <command>InformationRegister.ИнформацияПользователей.Command.ВыгрузитьИнформациюОПользователяхВ_XML</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
+      <command>InformationRegister.ИнформацияПользователей.Command.ЗагрузитьИнформациюОПользователяхИзXML</command>
       <visible/>
     </visibilityFragments>
   </commandsVisibility>
@@ -33,7 +41,7 @@
       <commands>Catalog.ВерсииХранилища.StandardCommand.OpenList</commands>
       <commands>InformationRegister.ИнформацияПользователей.StandardCommand.OpenList</commands>
       <commands>Catalog.ОчередиВыполнения.StandardCommand.OpenList</commands>
-      <commands>InformationRegister.СостоянияВерсий.StandardCommand.OpenList</commands>
+      <commands>0:3590dd4a-581c-44c7-8ad4-04f93e6ef3b3</commands>
       <commands>InformationRegister.СостоянияХранилищ.StandardCommand.OpenList</commands>
       <commands>DataProcessor.РегламентныеИФоновыеЗадания.Command.РегламентныеИФоновыеЗадания</commands>
     </orderFragments>
@@ -42,6 +50,8 @@
       <commands>InformationRegister.ИнформацияПользователей.Command.ИменаПользователей</commands>
       <commands>DataProcessor.Настройки.Command.Настройки</commands>
       <commands>Catalog.ОчередиВыполнения.Command.НастойкаОбщихОчередей</commands>
+      <commands>InformationRegister.ИнформацияПользователей.Command.ВыгрузитьИнформациюОПользователяхВ_XML</commands>
+      <commands>InformationRegister.ИнформацияПользователей.Command.ЗагрузитьИнформациюОПользователяхИзXML</commands>
     </orderFragments>
   </commandsOrder>
 </cmi:CommandInterface>

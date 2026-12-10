@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9159321b-e63f-4643-a9f6-d2d695949256">
+  <producedTypes>
+    <objectType typeId="2298e2ee-01bd-478c-802a-ba9558e83e04" valueTypeId="73e2465a-6ebe-4dc8-aa1b-6d1f0ffbe30a"/>
+    <managerType typeId="0e3c8add-23e5-475b-b1ae-a7883c680e8a" valueTypeId="f9f597ee-fd88-4ef5-bb9b-6be3b4615179"/>
+  </producedTypes>
+  <name>ЖурналРегистрации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Журнал регистрации</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ЖурналРегистрации.Form.ЖурналРегистрации</defaultForm>
+  <forms uuid="e487f926-bad7-424c-8d16-1d0dc853d819">
+    <name>ЖурналРегистрации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Журнал регистрации</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="eaad47a9-8fc3-4742-958d-a6c07ad4672c">
+    <name>ОтборЖурналаРегистрации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отбор журнала регистрации</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="f1449755-4cee-436c-93dd-bcedfdf7f4f7">
+    <name>РедакторСоставаСвойства</name>
+    <synonym>
+      <key>ru</key>
+      <value>Редактор состава свойства</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="cd8ec17c-74af-4cfd-a76b-35538698615d">
+    <name>ВыборЗначенийДляОтбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выбор значений для отбора</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="ef574989-d431-4643-88fa-adc41f298669">
+    <name>РазделениеДанныхСеанса</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разделение данных сеанса</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="4fc7b54b-38db-4b2e-aaa1-a4e39bbcb7c1">
+    <name>ФормаСобытия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма события</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

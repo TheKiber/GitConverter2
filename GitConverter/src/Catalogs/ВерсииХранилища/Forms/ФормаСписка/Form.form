@@ -542,6 +542,43 @@
           <autoMaxHeight>true</autoMaxHeight>
         </extInfo>
       </items>
+      <items xsi:type="form:FormField">
+        <name>ВыгруженыТолькоИзменения</name>
+        <id>37</id>
+        <title>
+          <key>ru</key>
+          <value>Частичная выгрузка</value>
+        </title>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <dataPath xsi:type="form:DataPath">
+          <segments>Список.ВыгруженыТолькоИзменения</segments>
+        </dataPath>
+        <extendedTooltip>
+          <name>ВыгруженыТолькоИзмененияРасширеннаяПодсказка</name>
+          <id>39</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ВыгруженыТолькоИзмененияКонтекстноеМеню</name>
+          <id>38</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <type>CheckBoxField</type>
+        <editMode>Enter</editMode>
+        <showInHeader>true</showInHeader>
+        <headerHorizontalAlign>Left</headerHorizontalAlign>
+        <showInFooter>true</showInFooter>
+        <extInfo xsi:type="form:CheckBoxFieldExtInfo"/>
+      </items>
       <items xsi:type="form:FormGroup">
         <name>СкрытыеПоУмолчанию</name>
         <id>151</id>
@@ -756,7 +793,7 @@
           <extInfo xsi:type="form:CheckBoxFieldExtInfo"/>
         </items>
         <items xsi:type="form:FormField">
-          <name>ТекстОшибки</name>
+          <name>КраткийТекстОшибки</name>
           <id>142</id>
           <visible>true</visible>
           <enabled>true</enabled>
@@ -764,10 +801,10 @@
             <common>true</common>
           </userVisible>
           <dataPath xsi:type="form:DataPath">
-            <segments>Список.ТекстОшибки</segments>
+            <segments>Список.КраткийТекстОшибки</segments>
           </dataPath>
           <extendedTooltip>
-            <name>ТекстОшибкиРасширеннаяПодсказка</name>
+            <name>КраткийТекстОшибкиРасширеннаяПодсказка</name>
             <id>144</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
@@ -777,7 +814,7 @@
             </extInfo>
           </extendedTooltip>
           <contextMenu>
-            <name>ТекстОшибкиКонтекстноеМеню</name>
+            <name>КраткийТекстОшибкиКонтекстноеМеню</name>
             <id>143</id>
             <autoFill>true</autoFill>
           </contextMenu>
@@ -895,39 +932,6 @@
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
           </extInfo>
-        </items>
-        <items xsi:type="form:FormField">
-          <name>ВыгруженыТолькоИзменения</name>
-          <id>37</id>
-          <visible>true</visible>
-          <enabled>true</enabled>
-          <userVisible>
-            <common>true</common>
-          </userVisible>
-          <dataPath xsi:type="form:DataPath">
-            <segments>Список.ВыгруженыТолькоИзменения</segments>
-          </dataPath>
-          <extendedTooltip>
-            <name>ВыгруженыТолькоИзмененияРасширеннаяПодсказка</name>
-            <id>39</id>
-            <type>Label</type>
-            <autoMaxWidth>true</autoMaxWidth>
-            <autoMaxHeight>true</autoMaxHeight>
-            <extInfo xsi:type="form:LabelDecorationExtInfo">
-              <horizontalAlign>Left</horizontalAlign>
-            </extInfo>
-          </extendedTooltip>
-          <contextMenu>
-            <name>ВыгруженыТолькоИзмененияКонтекстноеМеню</name>
-            <id>38</id>
-            <autoFill>true</autoFill>
-          </contextMenu>
-          <type>CheckBoxField</type>
-          <editMode>Enter</editMode>
-          <showInHeader>true</showInHeader>
-          <headerHorizontalAlign>Left</headerHorizontalAlign>
-          <showInFooter>true</showInFooter>
-          <extInfo xsi:type="form:CheckBoxFieldExtInfo"/>
         </items>
         <visible>true</visible>
         <enabled>true</enabled>
@@ -1117,6 +1121,35 @@
             </picture>
             <representation>Picture</representation>
           </extInfo>
+        </items>
+        <items xsi:type="form:Button">
+          <name>СписокСправочникВерсииХранилищаЖурнал</name>
+          <id>162</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Items.Список.CurrentData.Ссылка</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>СписокСправочникВерсииХранилищаЖурналРасширеннаяПодсказка</name>
+            <id>163</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <commandName>Catalog.ВерсииХранилища.Command.Журнал</commandName>
+          <representation>Auto</representation>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <placementArea>UserCmds</placementArea>
+          <representationInContextMenu>Auto</representationInContextMenu>
+          <locationInCommandBar>InAdditionalSubmenu</locationInCommandBar>
         </items>
         <horizontalAlign>Left</horizontalAlign>
         <autoFill>true</autoFill>
@@ -1561,7 +1594,6 @@
         <textEdit>true</textEdit>
       </extInfo>
     </items>
-    <visible>true</visible>
     <enabled>true</enabled>
     <userVisible>
       <common>true</common>
@@ -1658,7 +1690,7 @@
 	КОНЕЦ КАК ИндексКартинкиВозниклаОшибка,
 	Шапка.ДатаНачалаОбработки КАК ДатаНачалаОбработки,
 	Шапка.КоличествоОшибок КАК КоличествоОшибок,
-	Шапка.ТекстОшибки КАК ТекстОшибки,
+	Шапка.КраткийТекстОшибки КАК КраткийТекстОшибки,
 	Шапка.ТребуетсяПолнаяВыгрузка КАК ТребуетсяПолнаяВыгрузка,
 	Шапка.Хеш КАК Хеш
 ИЗ
@@ -1684,64 +1716,44 @@
       <autoSaveUserSettings>true</autoSaveUserSettings>
       <getInvisibleFieldPresentations>true</getInvisibleFieldPresentations>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>Состав</dataPath>
-        <field>Состав</field>
+        <dataPath>Автор</dataPath>
+        <field>Автор</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ВерсияКонфигурации</dataPath>
-        <field>ВерсияКонфигурации</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ВозниклаОшибка</dataPath>
-        <field>ВозниклаОшибка</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>Хеш</dataPath>
-        <field>Хеш</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ТребуетсяПолнаяВыгрузка</dataPath>
-        <field>ТребуетсяПолнаяВыгрузка</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>Предопределенный</dataPath>
-        <field>Предопределенный</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ТекстОшибки</dataPath>
-        <field>ТекстОшибки</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>КоличествоОшибок</dataPath>
-        <field>КоличествоОшибок</field>
+        <dataPath>ИмяПредопределенныхДанных</dataPath>
+        <field>ИмяПредопределенныхДанных</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>Ссылка</dataPath>
         <field>Ссылка</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>Код</dataPath>
-        <field>Код</field>
+        <dataPath>Пользователь</dataPath>
+        <field>Пользователь</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>ПометкаУдаления</dataPath>
         <field>ПометкаУдаления</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>Владелец</dataPath>
-        <field>Владелец</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>ДатаСоздания</dataPath>
         <field>ДатаСоздания</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>Пользователь</dataPath>
-        <field>Пользователь</field>
+        <dataPath>Код</dataPath>
+        <field>Код</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Владелец</dataPath>
+        <field>Владелец</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>Комментарий</dataPath>
         <field>Комментарий</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Предопределенный</dataPath>
+        <field>Предопределенный</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>Состояние</dataPath>
@@ -1764,10 +1776,6 @@
         <field>КоличествоМетаданных</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ИмяПредопределенныхДанных</dataPath>
-        <field>ИмяПредопределенныхДанных</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>Email</dataPath>
         <field>Email</field>
         <title>
@@ -1778,14 +1786,6 @@
             </content>
           </localValue>
         </title>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ВерсияДанных</dataPath>
-        <field>ВерсияДанных</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>Автор</dataPath>
-        <field>Автор</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>АвторEmail</dataPath>
@@ -1800,8 +1800,20 @@
         </title>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ДатаНачалаОбработки</dataPath>
-        <field>ДатаНачалаОбработки</field>
+        <dataPath>ВерсияДанных</dataPath>
+        <field>ВерсияДанных</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ВерсияКонфигурации</dataPath>
+        <field>ВерсияКонфигурации</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ВозниклаОшибка</dataPath>
+        <field>ВозниклаОшибка</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ТребуетсяПолнаяВыгрузка</dataPath>
+        <field>ТребуетсяПолнаяВыгрузка</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>ИндексКартинкиВозниклаОшибка</dataPath>
@@ -1814,6 +1826,30 @@
             </content>
           </localValue>
         </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ДатаНачалаОбработки</dataPath>
+        <field>ДатаНачалаОбработки</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>КоличествоОшибок</dataPath>
+        <field>КоличествоОшибок</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>КраткийТекстОшибки</dataPath>
+        <field>КраткийТекстОшибки</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Хеш</dataPath>
+        <field>Хеш</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ПодробныеТекстыОшибок</dataPath>
+        <field>ПодробныеТекстыОшибок</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Состав</dataPath>
+        <field>Состав</field>
       </fields>
     </extInfo>
   </attributes>

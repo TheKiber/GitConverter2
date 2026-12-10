@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="149af35b-e05f-4417-9312-6a2f780aafae">
+  <name>ПустаяБаза83</name>
+  <synonym>
+    <key>ru</key>
+    <value>Пустая база83</value>
+  </synonym>
+  <templateType>BinaryData</templateType>
+</mdclass:CommonTemplate>

@@ -20,7 +20,7 @@
   <defaultRoles>Role.АдминистраторСистемы</defaultRoles>
   <defaultRoles>Role.ИнтерактивноеОткрытиеВнешнихОтчетовИОбработок</defaultRoles>
   <vendor>Фирма &quot;1С&quot;</vendor>
-  <version>2.0.1.11</version>
+  <version>2.0.1.15</version>
   <updateCatalogAddress>http://downloads.v8.1c.ru/tmplts/</updateCatalogAddress>
   <includeHelpInContents>true</includeHelpInContents>
   <help>
@@ -101,10 +101,12 @@
   <commonPictures>CommonPicture.Успешно</commonPictures>
   <commonPictures>CommonPicture.Успешно32</commonPictures>
   <commonPictures>CommonPicture.Ошибка</commonPictures>
+  <commonPictures>CommonPicture.Предупреждение</commonPictures>
   <sessionParameters>SessionParameter.ПараметрыКлиентаНаСервере</sessionParameters>
   <roles>Role.ПолныеПрава</roles>
   <roles>Role.АдминистраторСистемы</roles>
   <roles>Role.ИнтерактивноеОткрытиеВнешнихОтчетовИОбработок</roles>
+  <commonTemplates>CommonTemplate.ПустаяБаза83</commonTemplates>
   <commonModules>CommonModule.ДлительныеОперации</commonModules>
   <commonModules>CommonModule.ДлительныеОперацииКлиент</commonModules>
   <commonModules>CommonModule.КонвертацияХранилища</commonModules>
@@ -141,6 +143,7 @@
   <constants>Constant.МаксимальноеКоличествоЧастичныхВыгрузокПодряд</constants>
   <constants>Constant.МинутДоПринудительнойОстановки</constants>
   <constants>Constant.МинутДоПроверкиЗависания</constants>
+  <constants>Constant.НаLinuxСервереУстановленГрафическийИнтерфейс</constants>
   <constants>Constant.ШаблонКаталогаПлатформы</constants>
   <catalogs>Catalog.ВерсииХранилища</catalogs>
   <catalogs>Catalog.КопииХранилищКонфигурации</catalogs>
@@ -153,7 +156,10 @@
   <reports>Report.СкоростьКонвертации</reports>
   <dataProcessors>DataProcessor.РегламентныеИФоновыеЗадания</dataProcessors>
   <dataProcessors>DataProcessor.Настройки</dataProcessors>
+  <dataProcessors>DataProcessor.ЖурналРегистрации</dataProcessors>
   <informationRegisters>InformationRegister.ИнформацияПользователей</informationRegisters>
   <informationRegisters>InformationRegister.СостоянияВерсий</informationRegisters>
   <informationRegisters>InformationRegister.СостоянияХранилищ</informationRegisters>
+  <informationRegisters>InformationRegister.СтатистикаВерсий</informationRegisters>
+  <informationRegisters>InformationRegister.УдалитьСостоянияВерсии</informationRegisters>
 </mdclass:Configuration>

@@ -226,7 +226,7 @@
       <editMode>Enter</editMode>
       <showInHeader>true</showInHeader>
       <headerPicture xsi:type="core:PictureRef">
-        <picture>StdPicture.DialogExclamation</picture>
+        <picture>CommonPicture.Предупреждение</picture>
       </headerPicture>
       <headerHorizontalAlign>Left</headerHorizontalAlign>
       <showInFooter>true</showInFooter>
@@ -678,7 +678,7 @@
         </extInfo>
       </items>
       <items xsi:type="form:FormField">
-        <name>ТекстыОшибок</name>
+        <name>КраткийТекстОшибки</name>
         <id>134</id>
         <visible>true</visible>
         <enabled>true</enabled>
@@ -686,10 +686,10 @@
           <common>true</common>
         </userVisible>
         <dataPath xsi:type="form:DataPath">
-          <segments>Список.ТекстыОшибок</segments>
+          <segments>Список.КраткийТекстОшибки</segments>
         </dataPath>
         <extendedTooltip>
-          <name>ТекстыОшибокРасширеннаяПодсказка</name>
+          <name>КраткийТекстОшибкиРасширеннаяПодсказка</name>
           <id>136</id>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
@@ -699,7 +699,7 @@
           </extInfo>
         </extendedTooltip>
         <contextMenu>
-          <name>ТекстыОшибокКонтекстноеМеню</name>
+          <name>КраткийТекстОшибкиКонтекстноеМеню</name>
           <id>135</id>
           <autoFill>true</autoFill>
         </contextMenu>
@@ -1820,7 +1820,7 @@
 	СостоянияХранилищ.НачалоОбработки КАК НачалоОбработки,
 	СостоянияХранилищ.ЗавершениеОбработки КАК ЗавершениеОбработки,
 	СостоянияХранилищ.ВозниклаОшибка КАК ВозниклаОшибка,
-	СостоянияХранилищ.ТекстыОшибок КАК ТекстыОшибок,
+	СостоянияХранилищ.КраткийТекстОшибки КАК КраткийТекстОшибки,
 	СостоянияХранилищ.КоличествоОшибок КАК КоличествоОшибок
 ИЗ
 	Справочник.ХранилищаКонфигураций КАК ХранилищаКонфигураций
@@ -1837,20 +1837,60 @@
         <field>Ссылка</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ВыполнятьКоммиты</dataPath>
-        <field>ВыполнятьКоммиты</field>
+        <dataPath>НачалоСеанса</dataPath>
+        <field>НачалоСеанса</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ПерваяВерсия</dataPath>
-        <field>ПерваяВерсия</field>
+        <dataPath>КаталогВыгрузкиВерсий</dataPath>
+        <field>КаталогВыгрузкиВерсий</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ИмяВетки</dataPath>
-        <field>ИмяВетки</field>
+        <dataPath>Наименование</dataPath>
+        <field>Наименование</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ПользовательСервераGit</dataPath>
-        <field>ПользовательСервераGit</field>
+        <dataPath>ИндексКартинки1</dataPath>
+        <field>ИндексКартинки1</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Индекс картинки1</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Адрес</dataPath>
+        <field>Адрес</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ИндексКартинки2</dataPath>
+        <field>ИндексКартинки2</field>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Индекс картинки2</value>
+            </content>
+          </localValue>
+        </title>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ИдентификаторЗадания</dataPath>
+        <field>ИдентификаторЗадания</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ПометкаУдаления</dataPath>
+        <field>ПометкаУдаления</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ВерсияПлатформы</dataPath>
+        <field>ВерсияПлатформы</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>КоличествоОшибок</dataPath>
+        <field>КоличествоОшибок</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>МаксимальноеКоличествоПодготавливаемыхВерсий</dataPath>
@@ -1859,30 +1899,6 @@
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>ИмяПользователяХранилища</dataPath>
         <field>ИмяПользователяХранилища</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>КаталогВыгрузкиВерсий</dataPath>
-        <field>КаталогВыгрузкиВерсий</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>УдалятьКонфигурацииПоставщиков</dataPath>
-        <field>УдалятьКонфигурацииПоставщиков</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ПометкаУдаления</dataPath>
-        <field>ПометкаУдаления</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>Наименование</dataPath>
-        <field>Наименование</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>Адрес</dataPath>
-        <field>Адрес</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ИдентификаторЗадания</dataPath>
-        <field>ИдентификаторЗадания</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>ИмяПроектаEDT</dataPath>
@@ -1905,6 +1921,10 @@
         <field>ИспользованиеЗадания</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>Комментарий</dataPath>
+        <field>Комментарий</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>ВерсияВGit</dataPath>
         <field>ВерсияВGit</field>
       </fields>
@@ -1917,12 +1937,28 @@
         <field>УдалятьВременныеДанныеВерсииПослеКоммита</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ВыполнятьКоммиты</dataPath>
+        <field>ВыполнятьКоммиты</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ПерваяВерсия</dataPath>
+        <field>ПерваяВерсия</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>ПредставлениеРасписания</dataPath>
         <field>ПредставлениеРасписания</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>ПоследняяВерсия</dataPath>
         <field>ПоследняяВерсия</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ИмяВетки</dataPath>
+        <field>ИмяВетки</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ПользовательСервераGit</dataPath>
+        <field>ПользовательСервераGit</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>ПарольСервераGit</dataPath>
@@ -1941,20 +1977,12 @@
         <field>КоличествоКоммитов</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>УдалятьКонфигурацииПоставщиков</dataPath>
+        <field>УдалятьКонфигурацииПоставщиков</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>ВыгружатьИзменения</dataPath>
         <field>ВыгружатьИзменения</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>Комментарий</dataPath>
-        <field>Комментарий</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>КоличествоОшибок</dataPath>
-        <field>КоличествоОшибок</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>НачалоСеанса</dataPath>
-        <field>НачалоСеанса</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>НомерСеанса</dataPath>
@@ -1973,8 +2001,8 @@
         <field>ВозниклаОшибка</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ТекстыОшибок</dataPath>
-        <field>ТекстыОшибок</field>
+        <dataPath>КраткийТекстОшибки</dataPath>
+        <field>КраткийТекстОшибки</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>ОтправлятьКоммитыВРепозиторийGit</dataPath>
@@ -2009,6 +2037,10 @@
         <field>ИмяРасширения</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
+        <dataPath>ОчищатьНедостижимыеСсылки</dataPath>
+        <field>ОчищатьНедостижимыеСсылки</field>
+      </fields>
+      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>ТипХранилища</dataPath>
         <field>ТипХранилища</field>
       </fields>
@@ -2023,38 +2055,6 @@
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>ИмяПредопределенныхДанных</dataPath>
         <field>ИмяПредопределенныхДанных</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ВерсияПлатформы</dataPath>
-        <field>ВерсияПлатформы</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ИндексКартинки1</dataPath>
-        <field>ИндексКартинки1</field>
-        <title>
-          <localValue>
-            <content>
-              <key>ru</key>
-              <value>Индекс картинки1</value>
-            </content>
-          </localValue>
-        </title>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ОчищатьНедостижимыеСсылки</dataPath>
-        <field>ОчищатьНедостижимыеСсылки</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ИндексКартинки2</dataPath>
-        <field>ИндексКартинки2</field>
-        <title>
-          <localValue>
-            <content>
-              <key>ru</key>
-              <value>Индекс картинки2</value>
-            </content>
-          </localValue>
-        </title>
       </fields>
     </extInfo>
   </attributes>

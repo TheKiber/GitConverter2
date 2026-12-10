@@ -135,14 +135,16 @@
     <fillValue xsi:type="core:UndefinedValue"/>
   </resources>
   <resources uuid="0b5f2dbd-e4f9-48c9-828a-60c7aad3db26">
-    <name>ТекстыОшибок</name>
+    <name>КраткийТекстОшибки</name>
     <synonym>
       <key>ru</key>
-      <value>Тексты ошибок</value>
+      <value>Кратко</value>
     </synonym>
     <type>
       <types>String</types>
-      <stringQualifiers/>
+      <stringQualifiers>
+        <length>256</length>
+      </stringQualifiers>
     </type>
     <multiLine>true</multiLine>
     <extendedEdit>true</extendedEdit>
@@ -151,6 +153,21 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
     <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="66254df0-7504-4ce2-899e-4a2e1e352c13">
+    <name>ПодробныеТекстыОшибок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Подробные тексты ошибок</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
   </resources>
   <resources uuid="693fd6bd-31d3-4458-b9f8-910894d9bf01">
     <name>КоличествоОшибок</name>

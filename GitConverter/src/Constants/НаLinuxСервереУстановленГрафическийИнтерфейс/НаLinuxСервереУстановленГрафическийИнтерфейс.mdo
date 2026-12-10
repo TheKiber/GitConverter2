@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="34898e42-8d5f-4976-a51e-fc49a3c9c7b4">
+  <producedTypes>
+    <managerType typeId="936f9027-eab3-4c96-80ad-3e4736aae4bb" valueTypeId="28044491-97bb-4a07-af63-c6ae7bbdb3fb"/>
+    <valueManagerType typeId="3957f9e9-da5a-4d4f-a49a-d21fd8153d22" valueTypeId="c68ee837-e944-4cfb-92c4-4fb38168aeba"/>
+    <valueKeyType typeId="52d0e003-ade7-4b6d-965c-b140387fa8f2" valueTypeId="4dc74e51-feb5-4f1d-9754-cbdc142230d1"/>
+  </producedTypes>
+  <name>НаLinuxСервереУстановленГрафическийИнтерфейс</name>
+  <synonym>
+    <key>ru</key>
+    <value>На Linux сервере установлен графический интерфейс</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <toolTip>
+    <key>ru</key>
+    <value>Если графический интерфейс не установлен, то следует установить пакет xvfb (sudo apt install xvfb).</value>
+  </toolTip>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>
